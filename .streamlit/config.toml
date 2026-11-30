@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0F7B45"
+backgroundColor = "#F4F7F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111827"
+borderColor = "#D1D5DB"
+greenColor = "#0F7B45"
+redColor = "#DC2626"
+orangeColor = "#D97706"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#0F7B45", "#2563EB", "#D97706", "#DC2626", "#7C3AED", "#0891B2"]
+
+[server]
+headless = true
